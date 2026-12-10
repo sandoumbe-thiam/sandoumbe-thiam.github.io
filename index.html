@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio académique et professionnel de Sandoumbé THIAM, doctorant-chercheur à l'UCAD.">
+  <meta name="theme-color" content="#10243a">
+  <title>Sandoumbé THIAM | Portfolio académique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Accueil">ST<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="mainNav">
+      <a href="#profil" data-fr="Profil" data-en="Profile">Profil</a>
+      <a href="#recherche" data-fr="Recherche" data-en="Research">Recherche</a>
+      <a href="#publications" data-fr="Publications" data-en="Publications">Publications</a>
+      <a href="#enseignement" data-fr="Enseignement" data-en="Teaching">Enseignement</a>
+      <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
+      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </nav>
+    <button class="lang-switch" id="langSwitch" aria-label="Switch language">EN</button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-fr="PORTFOLIO ACADÉMIQUE & PROFESSIONNEL" data-en="ACADEMIC & PROFESSIONAL PORTFOLIO">PORTFOLIO ACADÉMIQUE & PROFESSIONNEL</p>
+          <h1>Sandoumbé<br><span>THIAM</span></h1>
+          <p class="hero-role" data-fr="Doctorant-chercheur en réseaux, systèmes et télécommunications" data-en="PhD Researcher in Networks, Systems and Telecommunications">Doctorant-chercheur en réseaux, systèmes et télécommunications</p>
+          <p class="hero-intro" data-fr="Chercheur à l’Université Cheikh Anta Diop de Dakar (UCAD), je travaille sur les méthodes intelligentes de localisation de capteurs dans les réseaux sans fil et l’Internet des objets." data-en="Researcher at Cheikh Anta Diop University of Dakar (UCAD), working on intelligent sensor localization methods for wireless networks and the Internet of Things.">Chercheur à l’Université Cheikh Anta Diop de Dakar (UCAD), je travaille sur les méthodes intelligentes de localisation de capteurs dans les réseaux sans fil et l’Internet des objets.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact" data-fr="Me contacter" data-en="Get in touch">Me contacter</a>
+            <a class="button secondary" href="#publications" data-fr="Voir mes travaux" data-en="Explore my work">Voir mes travaux</a>
+          </div>
+          <div class="hero-meta">
+            <span>⌖ Dakar, Sénégal</span>
+            <span>✦ UCAD · EDMI</span>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait-frame">
+            <img src="assets/photo-profil.jpg" alt="Portrait de Sandoumbé THIAM" onerror="this.style.display='none';document.getElementById('photoPlaceholder').style.display='grid'">
+            <div class="photo-placeholder" id="photoPlaceholder">
+              <div class="avatar-initials">ST</div>
+              <strong data-fr="Votre photo ici" data-en="Your photo here">Votre photo ici</strong>
+              <small data-fr="Remplacez assets/photo-profil.jpg par votre portrait" data-en="Replace assets/photo-profil.jpg with your portrait">Remplacez assets/photo-profil.jpg par votre portrait</small>
+            </div>
+          </div>
+          <div class="portrait-caption"><span class="pulse"></span><span data-fr="Recherche · Enseignement · Innovation" data-en="Research · Teaching · Innovation">Recherche · Enseignement · Innovation</span></div>
+        </div>
+      </div>
+      <div class="hero-bottomline"><span>01 / 06</span><span data-fr="Explorer le portfolio" data-en="Explore the portfolio">Explorer le portfolio</span><span>↓</span></div>
+    </section>
+
+    <section class="section" id="profil">
+      <div class="section-heading"><p class="eyebrow" data-fr="01 — À PROPOS" data-en="01 — ABOUT">01 — À PROPOS</p><h2 data-fr="Profil académique" data-en="Academic profile">Profil académique</h2></div>
+      <div class="about-grid">
+        <p class="lead" data-fr="À l’intersection des réseaux sans fil, de l’intelligence artificielle et des systèmes embarqués, mes travaux visent à concevoir des approches de localisation plus précises, robustes et adaptées aux contraintes des environnements IoT." data-en="At the intersection of wireless networks, artificial intelligence and embedded systems, my work aims to develop localization approaches that are more accurate, robust and suited to IoT environments.">À l’intersection des réseaux sans fil, de l’intelligence artificielle et des systèmes embarqués, mes travaux visent à concevoir des approches de localisation plus précises, robustes et adaptées aux contraintes des environnements IoT.</p>
+        <div class="facts">
+          <div><span class="fact-label" data-fr="Institution" data-en="Institution">Institution</span><strong>Université Cheikh Anta Diop de Dakar</strong></div>
+          <div><span class="fact-label" data-fr="École doctorale" data-en="Doctoral school">École doctorale</span><strong>EDMI — Mathématiques et Informatique</strong></div>
+          <div><span class="fact-label" data-fr="Spécialité" data-en="Field">Spécialité</span><strong data-fr="Réseaux, systèmes et télécommunications" data-en="Networks, Systems and Telecommunications">Réseaux, systèmes et télécommunications</strong></div>
+          <div><span class="fact-label" data-fr="Situation" data-en="Status">Situation</span><strong data-fr="Doctorat — phase finale" data-en="PhD — final stage">Doctorat — phase finale</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="recherche">
+      <div class="section-heading"><p class="eyebrow" data-fr="02 — RECHERCHE" data-en="02 — RESEARCH">02 — RECHERCHE</p><h2 data-fr="Explorer, modéliser,<br>innover." data-en="Explore, model,<br>innovate.">Explorer, modéliser,<br>innover.</h2></div>
+      <p class="section-intro" data-fr="Sujet de thèse : « Méthodes de localisation de capteurs dans le contexte de l’intelligence artificielle »." data-en="PhD topic: “Sensor localization methods in the context of artificial intelligence”.">Sujet de thèse : « Méthodes de localisation de capteurs dans le contexte de l’intelligence artificielle ».</p>
+      <div class="research-cards">
+        <article class="research-card"><span>01</span><h3 data-fr="Localisation de capteurs" data-en="Sensor localization">Localisation de capteurs</h3><p data-fr="Étude des méthodes de positionnement dans les réseaux de capteurs sans fil (WSN) et l’IoT." data-en="Study of positioning methods in wireless sensor networks (WSN) and IoT.">Étude des méthodes de positionnement dans les réseaux de capteurs sans fil (WSN) et l’IoT.</p></article>
+        <article class="research-card"><span>02</span><h3>IA · ANN · PSO</h3><p data-fr="Conception et évaluation de modèles neuronaux et d’approches hybrides pour améliorer la précision de localisation." data-en="Design and evaluation of neural models and hybrid approaches to improve localization accuracy.">Conception et évaluation de modèles neuronaux et d’approches hybrides pour améliorer la précision de localisation.</p></article>
+        <article class="research-card"><span>03</span><h3>UWB · BLE · IoT</h3><p data-fr="Analyse des technologies radio et des contraintes de déploiement dans les environnements connectés." data-en="Analysis of radio technologies and deployment constraints in connected environments.">Analyse des technologies radio et des contraintes de déploiement dans les environnements connectés.</p></article>
+        <article class="research-card"><span>04</span><h3 data-fr="Edge AI & robustesse" data-en="Edge AI & robustness">Edge AI & robustesse</h3><p data-fr="Prise en compte de la latence, de l’énergie, de la fiabilité et de la sécurité des systèmes de localisation." data-en="Consideration of latency, energy, reliability and security in localization systems.">Prise en compte de la latence, de l’énergie, de la fiabilité et de la sécurité des systèmes de localisation.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="section-heading"><p class="eyebrow" data-fr="03 — PRODUCTION SCIENTIFIQUE" data-en="03 — SCIENTIFIC OUTPUT">03 — PRODUCTION SCIENTIFIQUE</p><h2 data-fr="Publications" data-en="Publications">Publications</h2></div>
+      <p class="section-intro" data-fr="Quelques travaux scientifiques issus de mes activités de recherche. Les liens vers les textes intégraux et identifiants bibliographiques pourront être ajoutés." data-en="Selected scientific works from my research activities. Links to full texts and bibliographic identifiers can be added.">Quelques travaux scientifiques issus de mes activités de recherche. Les liens vers les textes intégraux et identifiants bibliographiques pourront être ajoutés.</p>
+      <div class="publication-list">
+        <article class="publication"><div class="pub-year">2025</div><div><p class="pub-type">NISS · IEEE</p><h3>Wireless sensor localization in the context of artificial intelligence</h3><p class="pub-authors">Sandoumbé Thiam, Ibrahima Diane, Ibrahima Niang</p><p class="pub-note" data-fr="NISS 2025, Tanger, Maroc." data-en="NISS 2025, Tangier, Morocco.">NISS 2025, Tanger, Maroc.</p></div><span class="pub-arrow">↗</span></article>
+        <article class="publication"><div class="pub-year">2025</div><div><p class="pub-type">EDMI-UCAD · SPRINGER</p><h3>Innovative methodology using artificial neural networks for accurate position determination in wireless sensor networks</h3><p class="pub-authors">Sandoumbé Thiam, Ibrahima Diane, Ibrahima Niang</p><p class="pub-note" data-fr="Conférence doctorale EDMI-UCAD 2025." data-en="EDMI-UCAD Doctoral Conference 2025.">Conférence doctorale EDMI-UCAD 2025.</p></div><span class="pub-arrow">↗</span></article>
+      </div>
+      <p class="small-note" data-fr="À compléter : DOI, liens IEEE Xplore / Springer et fichiers PDF lorsque disponibles." data-en="To complete: DOI, IEEE Xplore / Springer links and PDF files when available.">À compléter : DOI, liens IEEE Xplore / Springer et fichiers PDF lorsque disponibles.</p>
+    </section>
+
+    <section class="section soft-section" id="enseignement">
+      <div class="section-heading"><p class="eyebrow" data-fr="04 — TRANSMISSION" data-en="04 — TEACHING">04 — TRANSMISSION</p><h2 data-fr="Enseignement supérieur" data-en="Higher education teaching">Enseignement supérieur</h2></div>
+      <p class="section-intro" data-fr="Expériences d’enseignement et d’encadrement dans les domaines de l’informatique, des réseaux et des technologies numériques." data-en="Teaching and supervision experience in computer science, networking and digital technologies.">Expériences d’enseignement et d’encadrement dans les domaines de l’informatique, des réseaux et des technologies numériques.</p>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">Depuis 2024</span><div><h3>Faculté des Sciences et Techniques — UCAD</h3><p data-fr="Chargé de travaux dirigés : algorithmique avancée et langage C." data-en="Teaching assistant: advanced algorithms and C programming.">Chargé de travaux dirigés : algorithmique avancée et langage C.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2024–2025</span><div><h3>IDEE</h3><p data-fr="Chargé de cours." data-en="Lecturer.">Chargé de cours.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">Depuis 2024</span><div><h3>CURI</h3><p data-fr="Chargé de cours." data-en="Lecturer.">Chargé de cours.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2025</span><div><h3>Université Gaston Berger — UFR SAT / CFPP</h3><p data-fr="Chargé de cours." data-en="Lecturer.">Chargé de cours.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">À confirmer</span><div><h3>Institut Polytechnique des Métiers (IPM)</h3><p data-fr="Enseignement en Internet des objets (IoT) — niveau Master." data-en="Internet of Things (IoT) teaching — Master's level.">Enseignement en Internet des objets (IoT) — niveau Master.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="formation">
+      <div class="section-heading"><p class="eyebrow" data-fr="05 — PARCOURS" data-en="05 — EDUCATION">05 — PARCOURS</p><h2 data-fr="Formation académique" data-en="Education">Formation académique</h2></div>
+      <div class="education-grid">
+        <article><span class="edu-year">En cours</span><h3>Doctorat</h3><p data-fr="Réseaux, systèmes et télécommunications — EDMI, UCAD." data-en="Networks, Systems and Telecommunications — EDMI, UCAD.">Réseaux, systèmes et télécommunications — EDMI, UCAD.</p></article>
+        <article><span class="edu-year">2021</span><h3>Master II</h3><p data-fr="Réseaux, systèmes et télécommunications — UCAD." data-en="Networks, Systems and Telecommunications — UCAD.">Réseaux, systèmes et télécommunications — UCAD.</p></article>
+        <article><span class="edu-year">2019</span><h3>Master I</h3><p data-fr="UCAD." data-en="Cheikh Anta Diop University.">UCAD.</p></article>
+        <article><span class="edu-year">2018</span><h3>Licence professionnelle</h3><p data-fr="Informatique." data-en="Computer Science.">Informatique.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="competences">
+      <div class="section-heading"><p class="eyebrow" data-fr="06 — SAVOIR-FAIRE" data-en="06 — EXPERTISE">06 — SAVOIR-FAIRE</p><h2 data-fr="Compétences & certifications" data-en="Skills & certifications">Compétences & certifications</h2></div>
+      <div class="skills-grid">
+        <div><h3 data-fr="Domaines techniques" data-en="Technical areas">Domaines techniques</h3><div class="tags"><span>Réseaux informatiques</span><span>TCP/IP</span><span>IoT</span><span>WSN</span><span>UWB / BLE</span><span>IA / Machine Learning</span><span>ANN / PSO</span><span>Cybersécurité</span><span>Systèmes embarqués</span><span>Cloud & systèmes</span></div></div>
+        <div><h3 data-fr="Certifications professionnelles" data-en="Professional certifications">Certifications professionnelles</h3><div class="cert-card"><strong>Cisco CCNA</strong><span data-fr="Réseaux informatiques" data-en="Computer networking">Réseaux informatiques</span></div><div class="cert-card"><strong>Huawei HCIA</strong><span data-fr="Certification professionnelle Huawei" data-en="Huawei professional certification">Certification professionnelle Huawei</span></div><p class="small-note" data-fr="Ajouter les années et références exactes des certifications." data-en="Add the exact certification dates and credential IDs.">Ajouter les années et références exactes des certifications.</p></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow" data-fr="07 — ÉCHANGEONS" data-en="07 — LET'S CONNECT">07 — ÉCHANGEONS</p><h2 data-fr="Construisons de nouvelles<br>collaborations." data-en="Let's build new<br>collaborations.">Construisons de nouvelles<br>collaborations.</h2></div>
+      <p class="section-intro" data-fr="Pour une collaboration scientifique, une opportunité d’enseignement, un projet ou toute demande professionnelle, vous pouvez me contacter." data-en="For research collaborations, teaching opportunities, projects or professional enquiries, feel free to contact me.">Pour une collaboration scientifique, une opportunité d’enseignement, un projet ou toute demande professionnelle, vous pouvez me contacter.</p>
+      <div class="contact-links">
+        <a href="mailto:VOTRE-ADRESSE-EMAIL" class="contact-link"><span>Email</span><strong>Ajouter votre adresse e-mail ↗</strong></a>
+        <a href="#" class="contact-link" id="linkedinLink"><span>LinkedIn</span><strong>Ajouter votre profil LinkedIn ↗</strong></a>
+        <a href="#" class="contact-link" id="githubLink"><span>GitHub</span><strong>Ajouter votre compte GitHub ↗</strong></a>
+      </div>
+      <div class="cv-panel"><div><p class="eyebrow">CURRICULUM VITAE</p><h3 data-fr="Consulter mon parcours en détail" data-en="View my full background">Consulter mon parcours en détail</h3><p data-fr="Ajoutez votre CV PDF dans le dossier assets et nommez-le CV-Sandoumbe-Thiam.pdf." data-en="Add your PDF CV to the assets folder and name it CV-Sandoumbe-Thiam.pdf.">Ajoutez votre CV PDF dans le dossier assets et nommez-le CV-Sandoumbe-Thiam.pdf.</p></div><a class="button light" href="assets/CV-Sandoumbe-Thiam.pdf" target="_blank" data-fr="Voir le CV ↗" data-en="View CV ↗">Voir le CV ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#accueil">ST<span>.</span></a><p>© <span id="year"></span> Sandoumbé THIAM. <span data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></p><a href="#accueil" data-fr="Retour en haut ↑" data-en="Back to top ↑">Retour en haut ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
