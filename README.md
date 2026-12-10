@@ -1,28 +1,13 @@
 # Portfolio de Sandoumbé THIAM
 
-Site statique bilingue (français/anglais), prêt pour GitHub Pages.
+Portfolio statique bilingue préparé à partir du dossier de candidature fourni.
 
-## 1. Personnalisation indispensable
-Avant publication :
-- Remplacer `assets/photo-profil.jpg` par votre portrait (format JPG, idéalement portrait vertical).
-- Ajouter votre CV PDF sous `assets/CV-Sandoumbe-Thiam.pdf`.
-- Remplacer `VOTRE-ADRESSE-EMAIL` dans `index.html` par votre adresse e-mail.
-- Remplacer les liens LinkedIn et GitHub dans `index.html`.
-- Vérifier les dates, intitulés, affiliations et publications. Les informations signalées comme « à confirmer » doivent être validées.
+## Mise à jour sur GitHub
+Dans le dépôt `THIAM-byte/THIAM-byte.github.io`, remplacez les anciens `index.html`, `style.css`, `script.js` et le dossier `assets` par ceux de cette archive, puis cliquez sur **Commit changes**. GitHub Pages republiera automatiquement le site.
 
-## 2. Publier avec GitHub Pages
-1. Créer un compte sur https://github.com si nécessaire.
-2. Créer un nouveau dépôt nommé exactement `sandoumbe-thiam.github.io` (ou remplacer par votre identifiant GitHub suivi de `.github.io`).
-3. Décompresser cette archive.
-4. Envoyer à la racine du dépôt les fichiers `index.html`, `style.css`, `script.js` et le dossier `assets`.
-5. Dans GitHub : Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)` → Save.
-6. Attendre quelques minutes. Le site sera accessible à `https://VOTRE-IDENTIFIANT.github.io`.
+Le site ne comporte volontairement pas de photo de profil. La première page utilise un monogramme « ST ».
 
-## 3. Fichiers
-- `index.html` : contenu du portfolio.
-- `style.css` : mise en page responsive.
-- `script.js` : navigation mobile et changement de langue.
-- `assets/` : photo et CV à ajouter.
-
-## 4. Confidentialité
-Le dépôt GitHub Pages est public : ne téléversez pas de documents contenant des informations personnelles sensibles. Publiez uniquement les coordonnées et documents que vous souhaitez rendre accessibles à tous.
+## À personnaliser
+- Ajouter les URL exactes de LinkedIn et GitHub.
+- Ajouter les DOI ou pages éditeur des publications 2 et 3 si disponibles.
+- Vérifier que le CV et les coordonnées que vous publiez sont destinés à être accessibles publiquement.
