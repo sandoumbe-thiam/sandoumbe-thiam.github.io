@@ -16,3 +16,6 @@ L’emblème affiché est chargé depuis Wikimedia Commons. Fichier : [Logo Univ
 
 GitHub : https://github.com/sandoumbe-thiam
 LinkedIn : @Sandoumbé_Thiam (l’URL personnelle exacte reste à renseigner pour rendre ce lien cliquable).
+
+
+Logos institutionnels ajoutés dans `assets/` : `logo-ucad.jpeg` (UCAD) et `logo-asci.png` (ASCI). Conserver ces deux fichiers lors du déploiement GitHub Pages.

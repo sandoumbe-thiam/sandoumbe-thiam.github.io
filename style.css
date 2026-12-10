@@ -19,3 +19,13 @@
 @media(max-width:650px){.identity-card{height:300px}.identity-monogram{font-size:5rem}.highlights{grid-template-columns:1fr}.highlights div+div{border-left:0;border-top:1px solid var(--line)}.highlights div{padding:16px 20px}}
 
 .ucad-logo{display:block;width:74px;height:74px;object-fit:contain;margin-top:20px;background:#fff;border-radius:50%;padding:5px}.research-detail{max-width:1180px;margin:30px auto 0;padding:25px;border:1px solid #ffffff2c;background:#ffffff08}.research-detail h3,.teaching-summary h3,.mobility h3,.soft-skills h3{margin:0 0 10px;font:700 1.15rem Manrope}.research-detail p{color:#bdcad7;margin:0}.text-link{display:inline-block;margin-top:8px;color:#a77a36;font-size:.86rem;font-weight:700}.teaching-summary{margin-top:35px}.teaching-summary .tags{margin-top:14px}.mobility{margin-top:35px;padding:25px;background:var(--soft)}.mobility li{margin:8px 0;color:#536174}.competency-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:1180px;margin:auto}.competency-grid article{padding:24px;border:1px solid #ffffff2b;background:#ffffff08}.competency-grid h3{margin:0 0 10px;font:700 1.08rem Manrope;color:#e5c18b}.competency-grid p{margin:0;color:#c2ced9;font-size:.9rem}.soft-skills{max-width:1180px;margin:32px auto 0}.soft-skills .tags{margin-top:14px}.footer-linkedin{font-size:.8rem;color:#b5c1cc}@media(max-width:650px){.competency-grid{grid-template-columns:1fr}.ucad-logo{width:62px;height:62px}.research-detail{padding:18px}.mobility{padding:18px}}
+
+/* Logos institutionnels fournis */
+.institution-logos{background:#f5f7fa;border-top:1px solid #e2e7ed;border-bottom:1px solid #e2e7ed;padding:30px 7vw}
+.institution-logos-inner{max-width:1180px;margin:0 auto}
+.institution-logos .eyebrow{color:#8a6a3c;text-align:center;margin-bottom:18px}
+.institution-logo-list{display:flex;align-items:center;justify-content:center;gap:clamp(28px,7vw,90px);flex-wrap:wrap}
+.institution-logo-item{display:flex;align-items:center;gap:16px;max-width:420px;color:#425267;font-size:.85rem;font-weight:600}
+.institution-logo-item img{width:92px;height:76px;object-fit:contain;background:#fff;border-radius:4px;padding:3px}
+.institution-logo-item:nth-child(2) img{width:190px;height:76px;object-fit:contain}
+@media(max-width:650px){.institution-logos{padding:25px 7vw}.institution-logo-list{gap:22px}.institution-logo-item{justify-content:center;flex-direction:column;text-align:center;gap:8px}.institution-logo-item img{width:82px;height:68px}.institution-logo-item:nth-child(2) img{width:min(220px,75vw);height:65px}}
